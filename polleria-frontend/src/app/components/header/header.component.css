@@ -110,6 +110,12 @@
 }
 
 /* Header CTA */
+.header-actions {
+  display: flex;
+  align-items: center;
+  gap: var(--space-sm);
+}
+
 .header-cta {
   padding: 10px 20px;
   font-size: var(--text-sm);
@@ -206,7 +212,7 @@
     display: none;
   }
 
-  .header-cta {
+  .header-actions {
     display: none;
   }
 

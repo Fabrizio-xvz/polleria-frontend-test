@@ -33,10 +33,15 @@
       </ul>
     </nav>
 
-    <!-- CTA Button -->
-    <a class="btn btn-accent header-cta" (click)="scrollTo('contact')">
-      Solicitar Catálogo
-    </a>
+    <!-- CTA Buttons -->
+    <div class="header-actions">
+      <a class="btn btn-accent header-cta" (click)="scrollTo('contact')">
+        Solicitar Catálogo
+      </a>
+      <a class="btn btn-secondary header-cta" href="#" aria-label="Acceso para colaboradores">
+        Colaborador
+      </a>
+    </div>
 
     <!-- Mobile Menu Toggle -->
     <button
@@ -63,6 +68,11 @@
         <li>
           <a class="btn btn-accent mobile-cta" (click)="scrollTo('contact')">
             Solicitar Catálogo
+          </a>
+        </li>
+        <li>
+          <a class="btn btn-secondary mobile-cta" href="#" aria-label="Acceso para colaboradores">
+            Colaborador
           </a>
         </li>
       </ul>

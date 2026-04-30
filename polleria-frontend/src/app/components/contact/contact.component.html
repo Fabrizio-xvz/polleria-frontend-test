@@ -39,7 +39,7 @@
             </div>
             <div>
               <span class="detail-label">Teléfono</span>
-              <span class="detail-value">+51 (01) XXX-XXXX</span>
+              <span class="detail-value">966161363</span>
             </div>
           </div>
 
@@ -52,7 +52,7 @@
             </div>
             <div>
               <span class="detail-label">Email</span>
-              <span class="detail-value">contacto&#64;titishop.pe</span>
+              <span class="detail-value">adrian.ortizviera5&#64;gmail.com</span>
             </div>
           </div>
 
@@ -127,7 +127,7 @@
                   id="email"
                   name="email"
                   [(ngModel)]="formData.email"
-                  placeholder="tu&#64;email.com"
+                  placeholder="adrian.ortizviera5&#64;gmail.com"
                   required>
               </div>
             </div>
@@ -140,7 +140,7 @@
                   id="telefono"
                   name="telefono"
                   [(ngModel)]="formData.telefono"
-                  placeholder="+51 XXX XXX XXX">
+                  placeholder="966161363">
               </div>
               <div class="form-group">
                 <label for="empresa">Empresa / Negocio</label>
@@ -186,7 +186,7 @@
                   <circle cx="8" cy="8" r="7" stroke="#dc3545" stroke-width="1.5"/>
                   <path d="M8 4.5v4M8 10.5v1" stroke="#dc3545" stroke-width="1.5" stroke-linecap="round"/>
                 </svg>
-                Por favor, completa todos los campos obligatorios (*).
+                {{ errorMessage() }}
               </div>
             }
 
