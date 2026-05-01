@@ -1,0 +1,50 @@
+<section class="stats" id="stats">
+  <div class="stats-bg">
+    <div class="stats-pattern"></div>
+  </div>
+  <div class="container stats-container">
+    <div class="stats-header animate-on-scroll">
+      <h2>Nuestros Números Hablan</h2>
+      <p>Resultados que respaldan nuestro compromiso con la calidad y el servicio</p>
+    </div>
+
+    <div class="stats-grid">
+      @for (stat of stats; track stat.label) {
+        <div class="stat-card animate-on-scroll">
+          <div class="stat-icon">
+            @if (stat.icon === 'products') {
+              <svg width="32" height="32" viewBox="0 0 32 32" fill="none">
+                <rect x="6" y="8" width="8" height="8" rx="2" stroke="#E67E22" stroke-width="1.5"/>
+                <rect x="18" y="8" width="8" height="8" rx="2" stroke="#E67E22" stroke-width="1.5"/>
+                <rect x="6" y="20" width="8" height="8" rx="2" stroke="#E67E22" stroke-width="1.5"/>
+                <rect x="18" y="20" width="8" height="8" rx="2" stroke="#E67E22" stroke-width="1.5"/>
+              </svg>
+            }
+            @if (stat.icon === 'clients') {
+              <svg width="32" height="32" viewBox="0 0 32 32" fill="none">
+                <circle cx="12" cy="12" r="4" stroke="#E67E22" stroke-width="1.5"/>
+                <circle cx="22" cy="12" r="4" stroke="#E67E22" stroke-width="1.5"/>
+                <path d="M6 26c0-4 3-6 6-6h4c3 0 6 2 6 6" stroke="#E67E22" stroke-width="1.5" stroke-linecap="round"/>
+              </svg>
+            }
+            @if (stat.icon === 'deliveries') {
+              <svg width="32" height="32" viewBox="0 0 32 32" fill="none">
+                <rect x="4" y="10" width="16" height="12" rx="2" stroke="#E67E22" stroke-width="1.5"/>
+                <path d="M20 14h4l4 4v4h-8v-8z" stroke="#E67E22" stroke-width="1.5" stroke-linejoin="round"/>
+                <circle cx="11" cy="24" r="2" stroke="#E67E22" stroke-width="1.5"/>
+                <circle cx="24" cy="24" r="2" stroke="#E67E22" stroke-width="1.5"/>
+              </svg>
+            }
+            @if (stat.icon === 'categories') {
+              <svg width="32" height="32" viewBox="0 0 32 32" fill="none">
+                <path d="M4 8h24v4H4zM4 16h24v4H4zM4 24h16v4H4z" stroke="#E67E22" stroke-width="1.5" stroke-linejoin="round"/>
+              </svg>
+            }
+          </div>
+          <span class="stat-number">{{ stat.value }}{{ stat.suffix }}</span>
+          <span class="stat-label">{{ stat.label }}</span>
+        </div>
+      }
+    </div>
+  </div>
+</section>

@@ -1,0 +1,81 @@
+<header class="header" [class.scrolled]="isScrolled()" id="header">
+  <div class="header-container">
+    <!-- Logo -->
+    <a class="logo" (click)="scrollTo('hero')" role="button" tabindex="0">
+      <div class="logo-icon">
+        <svg width="40" height="40" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <rect width="40" height="40" rx="8" fill="url(#logo-grad)"/>
+          <path d="M10 14h20v2H10zM10 19h20v2H10zM10 24h14v2H10z" fill="#fff"/>
+          <circle cx="30" cy="25" r="5" fill="#E67E22"/>
+          <path d="M28 25l2 2 3-3" stroke="#fff" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+          <defs>
+            <linearGradient id="logo-grad" x1="0" y1="0" x2="40" y2="40">
+              <stop offset="0%" stop-color="#0D2240"/>
+              <stop offset="100%" stop-color="#1A4A8A"/>
+            </linearGradient>
+          </defs>
+        </svg>
+      </div>
+      <div class="logo-text">
+        <span class="logo-name">TitiShop</span>
+        <span class="logo-tagline">Importaciones</span>
+      </div>
+    </a>
+
+    <!-- Desktop Navigation -->
+    <nav class="nav-desktop" aria-label="Navegación principal">
+      <ul class="nav-list">
+        <li><a class="nav-link" (click)="scrollTo('hero')">Inicio</a></li>
+        <li><a class="nav-link" (click)="scrollTo('about')">Quiénes Somos</a></li>
+        <li><a class="nav-link" (click)="scrollTo('products')">Productos</a></li>
+        <li><a class="nav-link" (click)="scrollTo('services')">Servicios</a></li>
+        <li><a class="nav-link" (click)="scrollTo('contact')">Contacto</a></li>
+      </ul>
+    </nav>
+
+    <!-- CTA Buttons -->
+    <div class="header-actions">
+      <a class="btn btn-accent header-cta" (click)="scrollTo('contact')">
+        Solicitar Catálogo
+      </a>
+      <a class="btn btn-secondary header-cta" href="#" aria-label="Acceso para colaboradores">
+        Colaborador
+      </a>
+    </div>
+
+    <!-- Mobile Menu Toggle -->
+    <button
+      class="hamburger"
+      (click)="toggleMobileMenu()"
+      [class.active]="isMobileMenuOpen()"
+      aria-label="Abrir menú"
+      [attr.aria-expanded]="isMobileMenuOpen()">
+      <span class="hamburger-line"></span>
+      <span class="hamburger-line"></span>
+      <span class="hamburger-line"></span>
+    </button>
+  </div>
+
+  <!-- Mobile Navigation -->
+  <div class="mobile-nav" [class.open]="isMobileMenuOpen()">
+    <nav aria-label="Navegación móvil">
+      <ul class="mobile-nav-list">
+        <li><a class="mobile-nav-link" (click)="scrollTo('hero')">Inicio</a></li>
+        <li><a class="mobile-nav-link" (click)="scrollTo('about')">Quiénes Somos</a></li>
+        <li><a class="mobile-nav-link" (click)="scrollTo('products')">Productos</a></li>
+        <li><a class="mobile-nav-link" (click)="scrollTo('services')">Servicios</a></li>
+        <li><a class="mobile-nav-link" (click)="scrollTo('contact')">Contacto</a></li>
+        <li>
+          <a class="btn btn-accent mobile-cta" (click)="scrollTo('contact')">
+            Solicitar Catálogo
+          </a>
+        </li>
+        <li>
+          <a class="btn btn-secondary mobile-cta" href="#" aria-label="Acceso para colaboradores">
+            Colaborador
+          </a>
+        </li>
+      </ul>
+    </nav>
+  </div>
+</header>
